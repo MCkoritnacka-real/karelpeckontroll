@@ -1,0 +1,14 @@
+-rootPath
+/home/mckoritnacka/kotol_control
+-cmake-output
+-output-file
+/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/.qt/qml_imports/appkotol_control_conf.cmake
+-importPath
+/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/kotol_control
+-importPath
+/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug
+-importPath
+/home/mckoritnacka/Qt/6.10.0/gcc_arm64/qml
+-qrcFiles
+/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/.qt/rcc/qmake_kotol_control.qrc
+/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/.qt/rcc/appkotol_control_raw_qml_0.qrc

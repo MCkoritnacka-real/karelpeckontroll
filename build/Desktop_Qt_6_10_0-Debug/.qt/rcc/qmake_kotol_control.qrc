@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/kotol_control">
+    <file alias="qmldir">/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/kotol_control/qmldir</file>
+  </qresource>
+</RCC>
+

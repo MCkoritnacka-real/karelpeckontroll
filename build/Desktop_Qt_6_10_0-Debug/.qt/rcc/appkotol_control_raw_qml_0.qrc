@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/kotol_control/">
+    <file alias="Main.qml">/home/mckoritnacka/kotol_control/Main.qml</file>
+  </qresource>
+</RCC>
+

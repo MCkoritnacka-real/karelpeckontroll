@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appkotol_control_FILE /home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug/appkotol_control)
+set(__QT_DEPLOY_TARGET_appkotol_control_TYPE EXECUTABLE)

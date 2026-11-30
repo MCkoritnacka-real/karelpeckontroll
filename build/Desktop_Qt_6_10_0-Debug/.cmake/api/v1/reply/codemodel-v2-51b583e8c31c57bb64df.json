@@ -1,0 +1,205 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a375b1d66a6c993c2e07.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "kotol_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-aa2a043800248a988279.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-a2621b2f612445ccf346.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-d45a2c81b59d176a43f7.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-3e7935f96b294b67bcb8.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-93c776c390234281b7a5.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control-Debug-7f72972c365eaa00fc51.json",
+					"name" : "appkotol_control",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_autogen-Debug-ab3398dfe5cd89aa1ea5.json",
+					"name" : "appkotol_control_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_autogen_timestamp_deps-Debug-3930fa0fd90109b8f111.json",
+					"name" : "appkotol_control_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_copy_qml-Debug-312b0aefb0464d65cdbb.json",
+					"name" : "appkotol_control_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_copy_res-Debug-c477b5c262051382206e.json",
+					"name" : "appkotol_control_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_qmlimportscan-Debug-0beee3461036717e5e5d.json",
+					"name" : "appkotol_control_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_qmllint-Debug-453bc07be274f90bfbdc.json",
+					"name" : "appkotol_control_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_qmllint_json-Debug-bb6864c92f167b288de0.json",
+					"name" : "appkotol_control_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_qmllint_module-Debug-531e56762a7a6800e87e.json",
+					"name" : "appkotol_control_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appkotol_control_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appkotol_control_qmltyperegistration-Debug-92cd553cc651bcdb8d77.json",
+					"name" : "appkotol_control_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-98fd24c548e0ee0cab72.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appkotol_control_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appkotol_control_aotstats_target-Debug-5471f42238272d8f30d4.json",
+					"name" : "module_appkotol_control_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/mckoritnacka/kotol_control/build/Desktop_Qt_6_10_0-Debug",
+		"source" : "/home/mckoritnacka/kotol_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,6 @@
+module kotol_control
+typeinfo appkotol_control.qmltypes
+prefer :/kotol_control/
+Main 1.0 Main.qml
+depends QtQuick
+
